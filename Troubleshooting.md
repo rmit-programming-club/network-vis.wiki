@@ -3,7 +3,7 @@ Here we'll have common problems/errors and instructions on how to tackle them.
 
 # Windows
 
-## Compiling & Ruining application locally
+## Compiling & Runing application locally
 ### Errors
 1. stylesheet_link_tag object doesn't support this property or method
 
