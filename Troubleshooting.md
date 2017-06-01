@@ -27,7 +27,10 @@ http://jekyll-windows.juthilo.com/1-ruby-and-devkit/
 
 
 Solution: https://railsapps.github.io/openssl-certificate-verify-failed.html
+
 Scroll down to the 'Windows Solutions' part
+
 Fletcher Nichol shows how to download a cacert.pem file and set an environment variable to install the certificate authorities needed by the OpenSSL library.
+
 
 You can also try hacking the open-uri source: How to Use an Application Template from Github when You’re Developing in Rails on Windows
