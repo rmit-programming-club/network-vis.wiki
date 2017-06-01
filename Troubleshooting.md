@@ -15,10 +15,16 @@ Solution:
 
 -----
 * Gems not installing/bundler runs with error "could not create Makefile die to some reason"
-Follow this guide. Section: Install the Ruby DevKit
+Follow this guide. 
+
+
+Solution: Install the Ruby DevKit
 http://jekyll-windows.juthilo.com/1-ruby-and-devkit/
 
 -----
 
 * could not verify the SSL certificate for http://rails-assets.org/
-Solution: 
+
+
+Solution: To connect without using SSL, edit your Gemfile
+sources and change 'https' to 'http'.
