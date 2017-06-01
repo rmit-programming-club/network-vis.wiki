@@ -26,5 +26,4 @@ http://jekyll-windows.juthilo.com/1-ruby-and-devkit/
 * could not verify the SSL certificate for http://rails-assets.org/
 
 
-Solution: To connect without using SSL, edit your Gemfile
-sources and change 'https' to 'http'.
+Solution: 
