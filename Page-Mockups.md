@@ -1,8 +1,8 @@
 
 #### `/profiles/<org name>`
 
-![Org page mockup](http://imgur.com/a/iP026)
+![Org page mockup](http://i.imgur.com/315lPIh.jpg)
 
 #### `/profiles/<org name>/<member username>`
 
-![Member page mockup](http://imgur.com/a/aiqwh)
+![Member page mockup](http://i.imgur.com/5oPDWzh.jpg)
